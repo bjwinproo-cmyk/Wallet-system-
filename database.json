@@ -1,0 +1,36 @@
+{
+  "users": {
+    "user123": {
+      "name": "Nayeem",
+      "phone": "017xxxxxxxx",
+      "role": "user",
+      "agentID": "agent123",
+      "balance": 1000
+    }
+  },
+  "agents": {
+    "agent123": {
+      "name": "Agent Rahim",
+      "phone": "018xxxxxxxx",
+      "role": "agent"
+    }
+  },
+  "deposits": {
+    "deposit123": {
+      "userID": "user123",
+      "agentID": "agent123",
+      "amount": 500,
+      "status": "pending",
+      "timestamp": "2025-08-12T00:00:00Z"
+    }
+  },
+  "withdrawals": {
+    "withdrawal123": {
+      "userID": "user123",
+      "agentID": "agent123",
+      "amount": 300,
+      "status": "pending",
+      "timestamp": "2025-08-12T00:00:00Z"
+    }
+  }
+}
